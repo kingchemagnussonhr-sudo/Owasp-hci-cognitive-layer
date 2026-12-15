@@ -1,4 +1,4 @@
-# CV-01: Automation Bias Exploitation
+# CWE-01: Automation Bias Exploitation
 ### Human overreliance on AI outputs without sufficient verification.
 
 ## 1. Definition
