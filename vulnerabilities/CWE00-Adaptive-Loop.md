@@ -1,4 +1,4 @@
-# CV-00: The Adaptive Loop
+# CWE-00: The Adaptive Loop
 ### A Foundational Interaction-Level Risk-Generating Mechanism
 *OWASP HCI Cognitive Layer*
 
