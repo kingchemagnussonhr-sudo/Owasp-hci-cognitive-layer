@@ -1,4 +1,4 @@
-# CV-08-O: Cognitive Capital Erosion (Operational Edition)
+# CWE-08-O: Cognitive Capital Erosion (Operational Edition)
 
 **OWASP HCI Cognitive Layer | Cognitive Vulnerability 08 — Operational Variant**
 **Status:** Draft v0.4-O
